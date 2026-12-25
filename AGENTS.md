@@ -13,7 +13,7 @@ Claude Code, Codex, Cursor and similar tools read this file. Keep it short.
 - Never disable TLS verification, auth checks, or input validation to make something "work".
 - Use parameterized queries. Never build SQL or shell commands from string concatenation with user input.
 - Do not add a dependency without saying why. Prefer well-maintained packages and pin versions via the lockfile.
-- Ask before: `git push`, deleting files outside the task, changing CI/CD, or touching infra/IAM.
+- Ask before: `git push`, deleting files, changing CI/CD, or touching infra/IAM.
 - If you find an exposed secret, stop and tell the user. Do not "fix" it silently, because it must be rotated.
 
 ## Conventions

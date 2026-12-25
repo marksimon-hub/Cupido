@@ -7,4 +7,4 @@ paths:
 # Testing rules
 
 <!-- TBD: add this project's testing rules as bullets (framework, naming, fixtures, what to mock). -->
-- No project-specific testing rules yet; follow the existing tests and run the project's test command before proposing a commit.
+- No test suite yet; when one is added, record its command in AGENTS.md and follow the existing tests.
